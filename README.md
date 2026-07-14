@@ -1,2 +1,2 @@
-# p-gina-de-receitas
+# pagina-de-receitas
 Projeto inicial de uma página de receita, focado em elementos de HTML e CSS
